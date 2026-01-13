@@ -1,0 +1,69 @@
+# Librerías básicas de análisis de datos ---  ---  ---  ((( V02)))
+
+# -------------------------------------------------------
+# Núcleo de análisis de datos----------------------------
+# -------------------------------------------------------
+numpy # sirve para cálculos numéricos eficientes
+pandas # manipulación y análisis de datos
+scipy # Estadística
+scikit-learn # Algoritmos de machine learning clásicos
+
+# -------------------------------------------------------
+# Visualización------------------------------------------
+# -------------------------------------------------------
+matplotlib # Gráficos estáticos 2D
+seaborn # Gráficos estadísticos basados en matplotlib
+plotly # Gráficos interactivos y visualizaciones web
+
+# -------------------------------------------------------
+# Machine Learning / NLP---------------------------------
+# -------------------------------------------------------
+transformers # Modelos de lenguaje preentrenados y
+datasets
+# Modelos y datasets de Hugging Face ---  ---  ---  --- 
+
+# -------------------------------------------------------
+# Formatos de datos (opcional pero útil)-----------------
+# -------------------------------------------------------
+pyarrow # formatos de datos modernos
+ 
+# -------------------------------------------------------
+# Utilidades varias--------------------------------------
+# -------------------------------------------------------
+python-dotenv # Variables de entorno _ .env.
+
+# -------------------------------------------------------
+# Estadística avanzada-----------------------------------
+# -------------------------------------------------------
+statsmodels
+pingouin #opcional para practicar pruebas estadísticas
+
+# -------------------------------------------------------
+# Entorno interactivo------------------------------------
+# -------------------------------------------------------
+ipython
+jupyterlab
+
+#### $ pip install -r requirements.txt ### ---  ---  --- 
+
+# Curiosidad
+# matplotlib → instala automáticamente contourpy, fonttools, cycler, kiwisolver
+# pandas → instala numpy, tzdata, python-dateutil, pytz
+# seaborn → instala matplotlib y pandas
+
+# -------------------------------------------------------
+# Librerías adicionales (complementarias)----------------
+# -------------------------------------------------------
+empiricaldist # Distribuciones empíricas (CDF/PMF), cuantiles y simulación; útil para probabilidad y estadística aplicada.
+pyjanitor # Limpieza y transformación de datos con funciones tipo “pipeline” sobre pandas (conveniencia para data wrangling).
+palmerpenguins # Dataset educativo “Palmer Penguins” para prácticas de EDA y modelos (similar a iris, pero más moderno).
+session-info # Reporte reproducible del entorno: versiones de Python y paquetes cargados (útil en notebooks).
+
+# -------------------------------------------------------
+# Submódulos (no se agregan al requirements)-------------
+# -------------------------------------------------------
+# Nota: lo siguiente son submódulos que se importan desde paquetes ya listados, por lo que NO van como dependencia separada:
+# - scipy.stats -> viene dentro de scipy
+# - sklearn.metrics -> viene dentro de scikit-learn
+# - statsmodels.api / statsmodels.formula.api / statsmodels.stats -> vienen dentro de statsmodels
+# - matplotlib.pyplot -> viene dentro de matplotlib
